@@ -20,6 +20,7 @@ public class WishMessageGenerator {
 	 
 	public String generateWishMessage(String user) {
 		System.out.println("WishMessageGenerator.generateWishMessage()");
+		System.out.println("Adding this to reflect in GIT");
 
 		int hour = dateTime.getHour();
 		if (hour < 12) {
